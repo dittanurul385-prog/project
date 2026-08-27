@@ -1414,7 +1414,6 @@ joblib.dump(X.columns.tolist(), 'feature_columns.pkl')
 
 print("✅ Random Forest model saved!")
 
-!pip install streamlit pyngrok
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
