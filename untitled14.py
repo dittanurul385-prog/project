@@ -1717,9 +1717,9 @@ print("✅ Random Forest model saved!")
 #     )
 #
 
-!ngrok config add-authtoken 3C7YxKZBVUAW15TzVhTUmv9RMBQ_4Wd97izQpX1nctn6hgfK3
 
-!streamlit run app.py &>/dev/null &
+
+
 
 from pyngrok import ngrok
 
